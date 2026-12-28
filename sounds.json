@@ -1,0 +1,58 @@
+{
+  "jesko_engine": {
+    "sounds": [
+      {
+        "name": "supercars:jesko_engine"
+      }
+    ]
+  },
+  "jesko_start": {
+    "sounds": [
+      {
+        "name": "supercars:jesko_start"
+      }
+    ]
+  },
+  "jesko_stop": {
+    "sounds": [
+      {
+        "name": "supercars:jesko_stop"
+      }
+    ]
+  },
+  "divo_engine": {
+    "sounds": [
+      {
+        "name": "supercars:divo_engine"
+      }
+    ]
+  },
+  "divo_start": {
+    "sounds": [
+      {
+        "name": "supercars:divo_start"
+      }
+    ]
+  },
+  "divo_stop": {
+    "sounds": [
+      {
+        "name": "supercars:divo_stop"
+      }
+    ]
+  },
+  "horn": {
+    "sounds": [
+      {
+        "name": "supercars:horn"
+      }
+    ]
+  },
+  "click": {
+    "sounds": [
+      {
+        "name": "supercars:click"
+      }
+    ]
+  }
+}

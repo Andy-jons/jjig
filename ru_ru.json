@@ -1,0 +1,10 @@
+{
+  "item.supercars.jesko": "Koenigsegg Jesko",
+  "item.supercars.divo": "Bugatti Divo",
+  "entity.supercars.jesko": "Koenigsegg Jesko",
+  "entity.supercars.divo": "Bugatti Divo",
+  "itemGroup.supercars": "Supercars",
+  "key.categories.supercars": "Supercars",
+  "key.supercars.lights": "Фары",
+  "key.supercars.horn": "Гудок"
+}
